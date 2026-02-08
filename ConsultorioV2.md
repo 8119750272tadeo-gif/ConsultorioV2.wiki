@@ -1,0 +1,1 @@
+Proyecto desarrollado en Java que permite la administración básica de un consultorio médico, permite el alta de médicos, pacientes y citas.
